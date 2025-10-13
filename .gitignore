@@ -1,7 +1,5 @@
-```
-# Schema file - keep this in version control
-!schema.graphql
+(student_info.xml is a source/config file, not a build artifact or temp file, so no ignores needed)
 
-# Common build artifacts and dependencies would go here,
-# but no build artifacts detected in changes
+```gitignore
+
 ```
