@@ -1,26 +1,60 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+
 # Dependencies
-node_modules/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Build artifacts
-dist/
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
 build/
+dist/
 target/
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
 
 # Compressed files
 *.zip
@@ -45,4 +79,62 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# MyPy cache
+.mypy_cache/
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Julia
+julia-*/
+
+# Zig
+zig*/
+
+# Rust
+Cargo.lock
+target/
+
+# Go
+*.a
+*.o
+*.so
+*.dll
+*.exe
+*.out
+*.test
+*.prof
+coverage.out
+
+# Node
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+VolumeIcon.icns
 ```
