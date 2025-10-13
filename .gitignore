@@ -1,4 +1,7 @@
 ```
-# Protocol buffers
-*.proto
+*.txt
+*.tmp
+*.swp
+*.swo
+*.log
 ```
