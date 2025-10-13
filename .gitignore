@@ -1,4 +1,53 @@
 ```
-# No build artifacts, dependencies, or temp files detected in changes
-# Only Makefile added, which is a source/config file
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.rda
+*.Rda
+*.cache/
+*~
+
+# Dependencies and packages
+library/
+pkg/
+inst/lib/
+inst/libs/
+inst/doc/
+
+# Build artifacts
+src/*.so
+src/*.dll
+src/*.dylib
+src/*.o
+src/*.a
+src/*.obj
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+htmlcov/
+coverage/
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
 ```
