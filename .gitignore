@@ -1,34 +1,12 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*.o
-*.obj
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
 
-# Dependencies
-_opam/
-.dune/
-.dune-release/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*~
-
-# Distribution and build directories
-dist/
-_build/
-_dbuild/
+# Logs
+*.log
 ```
