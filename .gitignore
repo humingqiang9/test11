@@ -1,36 +1,52 @@
 ```
-# Erlang-specific ignores
-.eunit/
-.coverage/
-.erlang.cookie
-*.beam
-*.dump
-*.plt
-*.tab
-*.core
-ebin/
-
 # Dependencies
-.rebar3/
-_build/
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Package manager
+package-lock.json
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+dist/
+build/
+*.out
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+*.test.js
+test_*.js
+
+# Compiled assets
+*.min.js
+*.min.css
 ```
