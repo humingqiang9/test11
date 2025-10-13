@@ -1,0 +1,22 @@
+/* 定义一个旋转动画的关键帧 */
+@keyframes spin {
+  from {
+    transform: rotate(0deg); /* 动画开始时，元素旋转0度 */
+  }
+  to {
+    transform: rotate(360deg); /* 动画结束时，元素旋转360度 */
+  }
+}
+
+/* 应用动画到一个类 */
+.animated-rotating-element {
+  /* 设置动画名称和持续时间 */
+  animation-name: spin;
+  animation-duration: 2s; /* 动画持续2秒 */
+  animation-timing-function: linear; /* 动画以匀速进行 */
+  animation-iteration-count: infinite; /* 动画无限循环 */
+  width: 100px; /* 设置元素宽度 */
+  height: 100px; /* 设置元素高度 */
+  background-color: #3498db; /* 设置背景颜色 */
+  margin: 50px auto; /* 居中显示并添加外边距 */
+}
