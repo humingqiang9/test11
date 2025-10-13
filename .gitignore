@@ -1,1 +1,6 @@
-Nothing should be ignored based on the provided file changes. The only added file is `greeting_widget.dart`, which is a source code file and should not be ignored.
+```
+# UUID-based generated files
+*.json
+*.py
+
+```
