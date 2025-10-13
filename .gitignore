@@ -1,36 +1,14 @@
 ```
-# Erlang-specific ignores
-.eunit/
-.coverage/
-.erlang.cookie
-*.beam
-*.dump
-*.plt
-*.tab
-*.core
-ebin/
-
-# Dependencies
-.rebar3/
-_build/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-*.env.*
+# Memory reports and similar generated files
+*.txt
+!README.txt
+!LICENSE.txt
+!CHANGELOG.txt
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Shell scripts backup (if needed)
+*.sh~
 ```
