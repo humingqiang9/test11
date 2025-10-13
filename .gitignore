@@ -1,20 +1,5 @@
-```
-# Build artifacts
-*.o
-*.obj
-*.out
+(person_12345.rb is a source code file, so no .gitignore rules needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```ruby
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
