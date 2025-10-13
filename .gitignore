@@ -1,39 +1,26 @@
 ```
-# Compiled files
+# Compiled and build artifacts
 *.class
+*.o
+*.obj
+*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+target/
+lib_managed/
+project/
+*.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Build directories
-dist/
-build/
-target/
 ```
