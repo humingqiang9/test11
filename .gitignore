@@ -1,19 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+(book.xml is a source/config file, so no ignores needed)
 
-# Environment
-.env
-.env.local
-*.env.*
+```gitignore
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 ```
