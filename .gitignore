@@ -1,50 +1,106 @@
 ```
-# Compiled and build artifacts
-*.m
-*.o
-*.obj
-*.out
+# Kubernetes manifests
+*.yaml
+*.yml
 
-# Dependencies
-.julia/
-.julia-*/
+# If this is a Kubernetes project with potential build artifacts
+dist/
+build/
+target/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Python specific (if Python project)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-node_modules/
+.Python
 venv/
 .venv/
-.env
-.env.local
-.env.
-
-# Logs and temp files
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Node.js specific (if Node.js project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
 
-# Build directories
-dist/
-build/
+# Java specific (if Java project)
+*.class
+*.jar
+*.war
+*.ear
+*.tar.gz
 target/
+!.gitignore
+logs/
+*.log
+gradle/
 .gradle/
 
-# Compressed files
+# Go specific (if Go project)
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.dylib
+*.test
+*.prof
+vendor/
+
+# C/C++ specific (if C/C++ project)
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.dylib
+*.dSYM
+*.obj
+*.out
+
+# Ruby specific (if Ruby project)
+*.gem
+*.rbc
+.bundle/
+.coverage/
+InstalledFiles
+lib/bundler/man/
+pkg/
+rdoc/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Compression files
 *.zip
 *.gz
 *.tar
@@ -67,4 +123,14 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
 ```
