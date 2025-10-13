@@ -1,0 +1,1 @@
+-module(random_double_1760381734498293358).\n-export([double/1]).\n\ndouble(X) ->\n    X * 2.
