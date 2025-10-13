@@ -1,20 +1,52 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
+# Unity specific ignores
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.sln
+*.user
+*.userprefs
+*.unityproj
+*.meta
+*.cache
+*.pidb
+*.pdb
+*.unity
+*.unitypackage
+[Result of fi]/
 
-# Temporary files
+# Compiled and build artifacts
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.exe.config
+*.userprefs
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
-*~
-.swp
-.swo
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
