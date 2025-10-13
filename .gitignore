@@ -1,7 +1,1 @@
-```
-# Schema file - keep this in version control
-!schema.graphql
-
-# Common build artifacts and dependencies would go here,
-# but no build artifacts detected in changes
-```
+Nothing to output - the change list contains only a source code file (.lua) and no build artifacts, dependencies, or temp files that need to be ignored.
