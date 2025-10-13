@@ -1,36 +1,34 @@
 ```
-# Erlang-specific ignores
-.eunit/
-.coverage/
-.erlang.cookie
-*.beam
-*.dump
-*.plt
-*.tab
-*.core
-ebin/
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
 
 # Dependencies
-.rebar3/
-_build/
+_opam/
+.dune/
+.dune-release/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 *.swp
-*.swo
+*~
 
-# System files
-.DS_Store
-Thumbs.db
+# Distribution and build directories
+dist/
+_build/
+_dbuild/
 ```
