@@ -1,14 +1,5 @@
-```
-# Temporary files
-*.tmp
-*.temp
+(focus_directive_demo.vue is a source file, no build artifacts, dependencies, or temp files in the changes - output empty)
 
-# Memory reports and similar generated files
-*.txt
-!README.txt
-!LICENSE.txt
-!CHANGELOG.txt
+```vue
 
-# Shell scripts backup (if needed)
-*.sh~
 ```
