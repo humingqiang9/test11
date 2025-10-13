@@ -1,14 +1,13 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.mod
+*.smod
 
 # Dependencies
-lib/
-libs/
-target/
 build/
+dist/
 
 # Logs and temp files
 *.log
@@ -18,20 +17,26 @@ build/
 # Editors
 .vscode/
 .idea/
-*.iml
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
+# Coverage
 coverage/
 htmlcov/
 .coverage
-*.coverage
 
-# OS generated files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# System
 .DS_Store
 Thumbs.db
 ```
