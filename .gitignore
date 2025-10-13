@@ -1,1 +1,51 @@
-Nothing should be ignored based on the provided file changes. The added file 'login-form-9b2a.vue' is a source code file that should be tracked in version control.
+```
+# Dependencies
+.dart_tool/
+.packages
+
+# Build outputs
+build/
+*.apk
+*.aab
+*.app
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Environment
+.env
+.env.local
+.env.
+*.env
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Coverage
+coverage/
+*.coverage
+
+# Distribution
+dist/
+*.tar.gz
+*.zip
+
+# Dart-specific
+.dart_tool/
+.packages
+*.pem
+*.jks
+*.keystore
+```
