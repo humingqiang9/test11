@@ -1,3 +1,28 @@
-(linear_regression_model.py is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-(empty — output nothing)
+# Dependencies
+ebin/
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# Erlang specific
+erl_crash.dump
+```
