@@ -1,1 +1,20 @@
-Nothing should be ignored in this case, as the added file `hello_world_12345.html` is a source code file that should be tracked in version control. The change list contains only a source file (HTML file) and no build artifacts, dependencies, or temporary files that need to be ignored.
+```
+# Compiled files
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
