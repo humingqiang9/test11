@@ -1,42 +1,46 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Compiled Java files
 *.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+
+# Package manager directories
+node_modules/
 
 # Dependencies
-node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Logs and temp files
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Logs
 *.log
-*.tmp
+
+# IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Editors
-.vscode/
-.idea/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
