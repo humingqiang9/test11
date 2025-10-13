@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-zig_program_*
-
-# Dependencies
-zig-*/
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file 'Auto.dart' is a source code file that should be tracked in version control.
