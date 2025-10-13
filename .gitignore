@@ -1,7 +1,93 @@
 ```
-# Schema file - keep this in version control
-!schema.graphql
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Common build artifacts and dependencies would go here,
-# but no build artifacts detected in changes
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+*.class
+
+# Package managers
+node_modules/
+.npm/
+.yarn/
+.pnpm/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.conda/
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Gradle
+.gradle/
+
+# MyPy
+.mypy_cache/
+
+# PyTest
+.pytest_cache/
+
+# Julia
+julia-*/
+
+# Zig
+zig*/
 ```
