@@ -1,23 +1,26 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Configuration and playbook files
+*.yml
+*.yaml
 
-# Dependencies
-.crystal/
-lib/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
 
-# Editors
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Backup and temporary files
+*~
+*.bak
+*.backup
 ```
