@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package user;
+
+// Service to get user profile
+service UserProfileService {
+  rpc GetUserProfile (GetUserProfileRequest) returns (GetUserProfileResponse);
+}
+
+// Request message for GetUserProfile
+message GetUserProfileRequest {
+  string user_id = 1;
+}
+
+// Response message for GetUserProfile
+message GetUserProfileResponse {
+  User user = 1;
+}
+
+// User profile message
+message User {
+  string id = 1;
+  string name = 2;
+  string email = 3;
+  int32 age = 4;
+}
