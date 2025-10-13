@@ -1,0 +1,9 @@
+test_job:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - npm test
+  artifacts:
+    paths:
+      - test-results/
+    expire_in: 1 week
