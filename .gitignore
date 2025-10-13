@@ -1,34 +1,3 @@
-```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*.o
-*.obj
+(reverser.ex is an Elixir source file, which should not be ignored)
 
-# Dependencies
-_opam/
-.dune/
-.dune-release/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*~
-
-# Distribution and build directories
-dist/
-_build/
-_dbuild/
-```
+(empty — output nothing)
