@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the added file `test_rev_abc123.py` is a Python source code file that should be tracked in version control. The file changes contain only source code without any build artifacts, dependencies, or temporary files that would require ignoring.
+(index.js is a source file, so no .gitignore content needed)
