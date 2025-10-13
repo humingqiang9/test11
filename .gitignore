@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file 'create_table_abc123.py' is a source code file that should be tracked in version control.
+```
+# PowerShell script backup/swap files
+*.ps1~
+*~
+```
