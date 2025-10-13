@@ -1,0 +1,25 @@
+// Function to filter even numbers from an array
+function filterEvenNumbers(inputArray) {
+  if (!Array.isArray(inputArray)) {
+    throw new Error("Input must be an array.");
+  }
+  return inputArray.filter(num => typeof num === 'number' && num % 2 === 0);
+}
+
+// Example usage and file saving
+const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+const evenNumbers = filterEvenNumbers(numbers);
+
+console.log("Original array:", numbers);
+console.log("Filtered even numbers:", evenNumbers);
+
+// Save to a file with a random name
+const fs = require('fs');
+const path = require('path');
+
+// Generate a random filename
+const randomFileName = path.join(__dirname, `even_numbers_${Math.floor(Math.random() * 1000000)}.json`);
+
+// Write the filtered array to the file
+fs.writeFileSync(randomFileName, JSON.stringify(evenNumbers, null, 2));
+console.log(`Filtered numbers saved to: ${randomFileName}`);
