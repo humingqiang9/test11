@@ -1,0 +1,7 @@
+[2023-10-12 08:15:23] INFO: User 'alice' logged in from 192.168.1.10
+[2023-10-12 08:16:01] ERROR: Database connection failed for user 'bob'
+[2023-10-12 08:17:45] INFO: File 'report.pdf' downloaded by user 'charlie'
+[2023-10-12 08:18:22] ERROR: Permission denied for user 'dave' accessing /admin
+[2023-10-12 08:19:10] INFO: User 'eve' logged out
+[2023-10-12 08:20:05] ERROR: Database connection failed for user 'frank'
+[2023-10-12 08:21:33] ERROR: Invalid session token for user 'grace'
