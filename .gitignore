@@ -1,43 +1,32 @@
-```
-# VBA/Excel specific
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbe
-
+```fsharp
 # Compiled and build artifacts
+*.dll
+*.exe
+*.obj
+*.o
+*.a
+*.so
+*.class
 *.pyc
 __pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Build directories
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+bin/
+obj/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
@@ -45,7 +34,7 @@ target/
 *.swp
 *.swo
 
-# System files
+# System
 .DS_Store
 Thumbs.db
 
