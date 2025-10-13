@@ -1,34 +1,39 @@
 ```
-# Ada build artifacts
-*.ali
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Dependencies
-obj/
-lib/
-dist/
-build/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Configuration backup/temp files
+*.ini.bak
+*.ini~
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# System files
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
