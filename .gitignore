@@ -1,5 +1,40 @@
-(random_macro_02d6615a.vba matches a generated file pattern with random hash, but it's a single VBA source file that appears to be the main content being tracked, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.css.map
+*.min.css
 
-```gitignore
+# Temp files
+*.tmp
+*.temp
 
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 ```
