@@ -1,5 +1,33 @@
-(person_12345.rb is a source code file, so no .gitignore rules needed)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
+.env.
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 
-```ruby
+# Logs
+*.log
 
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
 ```
