@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file `get_current_user_info.ps1` is a PowerShell script file, which is source code and should be tracked in version control.
