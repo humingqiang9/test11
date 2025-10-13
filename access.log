@@ -1,0 +1,6 @@
+[Sun Sep 14 12:34:56 2025] [error] [client 192.168.1.100] File does not exist: /var/www/html/missing.html
+[Sun Sep 14 12:35:01 2025] [warning] [client 192.168.1.101] PHP Warning:  Undefined variable $count in /var/www/html/index.php on line 24
+[Sun Sep 14 12:35:10 2025] [error] [client 192.168.1.102] script '/var/www/html/calc.php' not found or unable to stat
+[Mon Sep 15 08:15:22 2025] [error] [client 10.0.0.10] client denied by server configuration: /var/www/html/admin
+[Tue Sep 16 16:45:33 2025] [notice] [client 192.168.1.1] AH00128: File does not exist: /var/www/html/favicon.ico
+[Tue Sep 16 16:45:33 2025] [error] [client 192.168.1.1] File does not exist: /var/www/html/favicon.ico
