@@ -1,39 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-temp_*
-
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-pip-log.txt
-pipenv.lock
-
-# Build artifacts
-build/
-dist/
-*.egg
-*.egg-info/
+# Configuration files
+config_*.xml
 ```
