@@ -1,53 +1,87 @@
 ```
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
-*.rda
-*.Rda
-*.cache/
-*~
+# Puppet related
+**/modules/**/*.pp
+**/manifests/**/*.pp
 
-# Dependencies and packages
-library/
-pkg/
-inst/lib/
-inst/libs/
-inst/doc/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Build artifacts
-src/*.so
-src/*.dll
-src/*.dylib
-src/*.o
-src/*.a
-src/*.obj
-
-# Temporary files
-*.tmp
-*.temp
-.DS_Store
-Thumbs.db
-
-# Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
-.coverage
-htmlcov/
-coverage/
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Editor files
-.vscode/
-.idea/
+*.tmp
 *.swp
 *.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.tox/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
