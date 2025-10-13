@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+(redis_script_12345.py is a source file, so nothing should be ignored)
