@@ -1,8 +1,60 @@
 ```
-# SQL query files (if they are temporary/intermediate)
-*.sql
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform.lock.hcl
 
-# If this is a database project, you might want to be more specific
-# For now, treating as potential temporary/query files
-query_*.sql
+# Dependencies
+node_modules/
+
+# Compiled and build artifacts
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.o
+*.a
+*.obj
+*.out
+*.exe
+*.dll
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
