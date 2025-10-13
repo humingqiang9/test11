@@ -1,0 +1,42 @@
+/* CSS-код для стилизации кнопки с тенью */
+
+/* Основной класс для кнопки */
+.shadow-button {
+  /* Размеры и внутренние отступы */
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px; /* Скругленные углы */
+  color: white; /* Цвет текста */
+  background-color: #007bff; /* Цвет фона */
+
+  /* Параметры тени */
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.2),  /* Основная тень */
+    0 6px 20px rgba(0, 0, 0, 0.19); /* Более широкая тень для глубины */
+
+  /* Плавный переход для эффектов при наведении */
+  transition: all 0.3s ease;
+}
+
+/* Эффект при наведении курсора */
+.shadow-button:hover {
+  background-color: #0056b3; /* Более темный фон при наведении */
+  /* Увеличиваем тень при наведении */
+  box-shadow:
+    0 6px 12px rgba(0, 0, 0, 0.25),
+    0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+/* Эффект при нажатии кнопки */
+.shadow-button:active {
+  transform: translateY(2px); /* Легкое смещение вниз при нажатии */
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.2),
+    0 4px 10px rgba(0, 0, 0, 0.15);
+}
