@@ -1,1 +1,41 @@
-Nothing should be ignored in this case, as the added file `test_rev_abc123.py` is a Python source code file that should be tracked in version control. The file changes contain only source code without any build artifacts, dependencies, or temporary files that would require ignoring.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Temporary/filtered data files
+filtered_data_*.py
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Build directories
+dist/
+build/
+target/
+```
