@@ -1,34 +1,5 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+(book.xml is a source/config file, not a build artifact or dependency, so no .gitignore rules needed)
 
-# Dependencies
-Pods/
-Carthage/
-.xcassets/
-*.xcodeproj/
-*.xcworkspace/
+```text
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# iOS/Mac build
-build/
-DerivedData/
-*.app
-*.ipa
-*.dSYM/
 ```
