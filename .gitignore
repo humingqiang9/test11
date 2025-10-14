@@ -1,4 +1,1 @@
-```toml
-# Configuration files
-*.toml
-```
+Nothing should be ignored since only a single Haskell source file (.hs) was added without any build artifacts, dependencies, or temporary files.
