@@ -1,1 +1,7 @@
-(memory_check_random_name.sh is a shell script, which is a source file, so nothing should be ignored)
+```
+# Temporary shell scripts
+*.sh
+
+# Process-specific temporary files
+memory_check_*.sh
+```
