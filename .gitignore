@@ -1,5 +1,1 @@
-(person_class.rb is a source file, so no ignores needed)
-
-```ruby
-
-```
+Nothing should be ignored based on the provided file changes. The added file `list_files_abc123.sh` is a shell script source file, which should not be ignored according to the rules.
