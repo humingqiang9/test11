@@ -1,1 +1,1 @@
-(ts is a source code file, so no need to ignore)
+Nothing needs to be added to .gitignore for this change list. The added file 'list_files_abc123.sh' is a shell script source file that should be tracked in version control.
