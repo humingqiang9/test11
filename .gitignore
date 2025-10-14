@@ -1,1 +1,22 @@
-Nothing to output - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.o
+*.so
+*.dll
+
+# Dependencies
+library/
+.packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Rprofile
+Renviron*
+```
