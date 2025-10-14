@@ -1,0 +1,2 @@
+Log File: /workspace/sample.log
+Total Errors: 4
