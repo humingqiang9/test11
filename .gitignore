@@ -1,12 +1,40 @@
-```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+target/
+Cargo.lock
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/*.rs.bk
 ```
+
+Wait, let me reconsider. The only added file is `hello_rust_1.rs`, which is a source code file. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list.
+
+(empty — output nothing)
