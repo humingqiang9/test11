@@ -1,52 +1,43 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.pdb
+*.ilk
 
-# Package manager
-package-lock.json
+# Dependencies
+packages/
+bin/
+obj/
+Debug/
+Release/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Editors
+.vs/
+.vscode/
+*.userprefs
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build outputs
-dist/
-build/
-*.out
-
-# IDE
-.vscode/
-.idea/
-
-# Testing
-*.test.js
-test_*.js
-
-# Compiled assets
-*.min.js
-*.min.css
+ehthumbs.db
+Icon?
 ```
