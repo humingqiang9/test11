@@ -1,5 +1,1 @@
-```
-# Generated from file changes
-# No build artifacts, dependencies, or temp files detected in changes
-# Only proto file added, which should be versioned
-```
+Nothing should be ignored based on the provided file changes, as only a source code file (.m) was added without any build artifacts, dependencies, or temporary files.
