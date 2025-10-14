@@ -1,7 +1,9 @@
 ```
-*.txt
-*.tmp
-*.swp
-*.swo
-*.log
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files with sensitive data
+*config*.ini
 ```
