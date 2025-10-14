@@ -1,8 +1,8 @@
 ```
-# Kubernetes manifests
-*.yaml
-*.yml
+# Temp files
+*.tmp
+*_
 
-# If this is a Kubernetes project, we might want to ignore other common files
-# but based on the single file change, only ignoring the pattern that matches
+# Backup files
+backup_*
 ```
