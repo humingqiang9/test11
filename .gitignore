@@ -1,5 +1,9 @@
-(tensorflow_linear_regression_script.py is a source file, so no .gitignore rules needed)
-
-```python
-
+```
+# Terraform files
+*.tf
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+terraform.tfvars.json
 ```
