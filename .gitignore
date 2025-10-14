@@ -1,39 +1,27 @@
 ```
-# Temporary files
+# Backup and temp files
+*_backup_script.sh
 *.tmp
-*.temp
-temp_*
+*.backup
+*.bak
 
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs
+# Logs and temporary files
 *.log
+*.swp
+*.swo
 
-# Environment
+# Environment and config
 .env
 .env.local
 .env.*
 
-# Editors
+# Editors and IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-pip-log.txt
-pipenv.lock
-
-# Build artifacts
-build/
-dist/
-*.egg
-*.egg-info/
+# System files
+.DS_Store
+Thumbs.db
 ```
