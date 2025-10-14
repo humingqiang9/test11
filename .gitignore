@@ -1,14 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Generated files
-max_result_*.txt
-```
+(empty)
