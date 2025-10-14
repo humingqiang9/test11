@@ -1,4 +1,11 @@
 ```
-# Protocol buffers
-*.proto
+# Temp files
+*.tmp
+*.swp
+
+# Shell scripts (if generated)
+*.sh
+
+# Logs
+*.log
 ```
