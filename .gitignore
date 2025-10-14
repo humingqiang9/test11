@@ -1,5 +1,54 @@
-(image_processor.py is a source file, NixbEr6O6p.jpg is an image file - neither should be ignored)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-```python
+# Dependencies
+.venv/
+venv/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Distribution / packaging
+.Python
+*.so
+.PyInstaller/
+dist/
+build/
+*.spec
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 ```
