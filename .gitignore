@@ -1,27 +1,47 @@
 ```
-# Backup and temp files
-*_backup_script.sh
-*.tmp
-*.backup
-*.bak
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
 
-# Logs and temporary files
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
 *.log
+*.tmp
 *.swp
-*.swo
 
-# Environment and config
-.env
-.env.local
-.env.*
-
-# Editors and IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+
+# Rust specific
+**/*.rs.bk
 ```
+
+Wait, looking at the input again - only `rust_project/user.rs` was added, which is a source file. There are no build artifacts, dependencies, or temp files in the changes. Following rule #6:
+
+(empty)
