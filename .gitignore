@@ -1,31 +1,12 @@
-```r
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
+```
+# Vue.js/JavaScript project
+node_modules/
 
-# Compiled/Binary files
-*.so
-*.o
-*.dll
-*.dylib
-
-# Dependencies
-lib/
-library/
-.packages/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.Renviron
-.Rprofile
+# Build artifacts
+dist/
+build/
+*.js.map
+*.css.map
 
 # Editor/IDE
 .vscode/
@@ -33,7 +14,16 @@ library/
 *.swp
 *.swo
 
-# System files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
 .DS_Store
 Thumbs.db
 ```
