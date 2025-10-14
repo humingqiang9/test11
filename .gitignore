@@ -1,17 +1,23 @@
 ```
+# Compiled Scala files
+*.class
+
+# Scala build artifacts
+*.jar
+*.war
+*.ear
+target/
+
 # Dependencies
-node_modules/
+lib_managed/
+project/project/
+project/target/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
+# IDE
 .idea/
+.vscode/
 
-# Environment
-.env
-.env.
+# Temporary files
+*.tmp
+*.log
 ```
