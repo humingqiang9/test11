@@ -1,50 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# SQL query files - assuming these might be generated
+*.sql
 
-# Dependencies
-julia-*/
-zig*/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.mypy_cache/
-.pytest_cache/
-
-# Node
-node_modules/
-
-# Virtual environments
-venv/
-.venv/
-
-# System files
-.DS_Store
-Thumbs.db
+# If this is a database project, you might want to be more specific
+# For now, treating as potential generated content
+insert_query_*.sql
 ```
