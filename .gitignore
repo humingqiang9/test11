@@ -1,39 +1,22 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration backup/temp files
-*.ini.bak
-*.ini~
-
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Perl-specific
+*.pl~
+
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
