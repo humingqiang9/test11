@@ -1,8 +1,6 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.gen
-gen-*/
+# GraphQL files
+*.graphql
 
 # Compiled and build artifacts
 *.pyc
@@ -10,7 +8,6 @@ __pycache__/
 *.o
 *.obj
 *.class
-*.exe
 *.dll
 *.so
 *.a
@@ -24,46 +21,23 @@ venv/
 .env.local
 .env.*
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.PyInstaller/
-.pytest_cache/
-.mypy_cache/
-.tox/
 .coverage
-htmlcov/
-.pytest_cache/
-.hypothesis/
 
 # Compressed files
 *.zip
@@ -84,8 +58,4 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
