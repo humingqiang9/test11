@@ -1,34 +1,8 @@
 ```
-# Ada build artifacts
-*.ali
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Dependencies
-obj/
-lib/
-dist/
-build/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+temp_*
 
-# System files
-.DS_Store
-Thumbs.db
+# Swap files
+swap_*
 ```
