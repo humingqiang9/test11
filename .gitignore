@@ -1,36 +1,6 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-
-# Compiled files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-.zig/
-zig-*/
-
-# Logs and temp files
-*.log
+*.txt
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.log
 ```
