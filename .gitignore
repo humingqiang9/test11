@@ -1,12 +1,19 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.fsx
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.cache
+*.build
+*.out
 
-# Configuration backup/temp files
-*.ini.bak
-*.ini~
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
 
 # Logs and temp files
 *.log
@@ -16,22 +23,8 @@
 # Editors
 .vscode/
 .idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
+*.userprefs
+*.user
 
 # OS generated files
 .DS_Store
