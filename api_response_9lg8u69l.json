@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Gqozpo",
+      "email": "user1@example.com",
+      "active": false
+    },
+    {
+      "id": 2,
+      "name": "rnryEN",
+      "email": "user2@example.com",
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "UqflRf",
+      "email": "user3@example.com",
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "CrNUFi",
+      "email": "user4@example.com",
+      "active": false
+    }
+  ],
+  "meta": {
+    "total_count": 28,
+    "page": 1,
+    "has_more": false
+  }
+}
