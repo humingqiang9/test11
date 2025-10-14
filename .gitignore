@@ -1,5 +1,4 @@
 ```
-# Generated from file changes
-# No build artifacts, dependencies, or temp files detected in changes
-# Only proto file added, which should be versioned
+# GraphQL
+*.graphql
 ```
