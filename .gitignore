@@ -1,1 +1,1 @@
-(random_script_174.pl is a source code file, so it should not be added to .gitignore)
+Nothing to output - the change list contains only a single source file (.v) without any build artifacts, dependencies, or temporary files that need to be ignored.
