@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <application>
+        <name>MySampleApp</name>
+        <version>1.0.0</version>
+        <debug>true</debug>
+    </application>
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <username>db_user</username>
+        <password>db_password</password>
+    </database>
+    <logging>
+        <level>INFO</level>
+        <file_path>/var/log/mysampleapp/app.log</file_path>
+    </logging>
+</configuration>
