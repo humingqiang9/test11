@@ -1,5 +1,9 @@
-(student_info.xml is a source/config file, not a build artifact or temp file, so no ignores needed)
+```
+# SQL query files (if they are temporary/generated)
+*.sql
 
-```gitignore
-
+# If the SQL file is a generated/temporary query result, you might want to ignore it
+# However, if it's a source file, it should not be ignored
+# Based on the pattern of the filename (query_23a8f7b1.sql), it appears to be a generated/temporary file
+query_*.sql
 ```
