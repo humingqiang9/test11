@@ -1,1 +1,7 @@
-(db_connect_9372.py is a source file, so no .gitignore rules needed)
+```
+# R-specific ignores
+*.RData
+*.rds
+*.Rhistory
+.Rproj.user/
+```
