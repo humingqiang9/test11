@@ -1,20 +1,13 @@
 ```
 # Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
+*.o
 *.obj
 *.out
-*.pdb
-*.ilk
 
 # Dependencies
-packages/
-bin/
-obj/
-Debug/
-Release/
+.Packages/
+build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -27,17 +20,12 @@ Release/
 *.env.*
 
 # Editors
-.vs/
 .vscode/
-*.userprefs
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+.idea/
+*.swp
+*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
 ```
