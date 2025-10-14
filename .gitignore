@@ -1,52 +1,7 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(service-config-789.yaml is a config file, so it should not be ignored)
 
-# Dependencies
-vendor/
+(service-config-789.yaml is added, and it's a YAML config file which should be tracked in git)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+Based on the file changes provided, only a config file (service-config-789.yaml) was added, which is a source/config file that should be tracked in version control. There are no build artifacts, dependencies, temporary files, or other items that need to be ignored.
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Archives
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-```
+(empty — output nothing)
