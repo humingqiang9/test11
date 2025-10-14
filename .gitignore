@@ -1,10 +1,17 @@
 ```
-# R plots and generated files
-Rplots.pdf
-*.pdf
+# Dependencies
+node_modules/
 
-# R build artifacts
-*.RData
-*.Rhistory
-.Rproj.user/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.
 ```
