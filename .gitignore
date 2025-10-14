@@ -1,8 +1,27 @@
 ```
-# SQL query files - assuming these might be generated
-*.sql
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
 
-# If this is a database project, you might want to be more specific
-# For now, treating as potential generated content
-insert_query_*.sql
+# Dependencies
+.julia/
+*.julia/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
