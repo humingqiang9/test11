@@ -1,51 +1,46 @@
 ```
-# Dependencies
-.dart_tool/
-.packages
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Build outputs
-build/
-*.apk
-*.aab
-*.app
-*.exe
-*.dll
-*.so
-*.dylib
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.
-*.env
+.env.*
 
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
 # Coverage
+.coverage
 coverage/
-*.coverage
+htmlcov/
 
-# Distribution
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Build directories
 dist/
-*.tar.gz
-*.zip
+build/
+*.egg
 
-# Dart-specific
-.dart_tool/
-.packages
-*.pem
-*.jks
-*.keystore
+# Cache directories
+.mypy_cache/
+.pytest_cache/
 ```
