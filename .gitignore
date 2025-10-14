@@ -1,1 +1,17 @@
-(crystal_queue_98765.py is a source file, so no ignores needed)
+```
+# Thrift generated files
+*.thrift.go
+*.thrift.py
+*.thrift.js
+*.thrift.java
+*.thrift.php
+*.thrift.rb
+*.thrift.perl
+*.thrift.cpp
+*.thrift.c
+*.thrift.st
+*.thrift.html
+*.thrift.md
+*.thrift.txt
+gen-*/
+```
