@@ -1,15 +1,20 @@
 ```
-# Temporary files
+# R plots and generated files
+Rplots.pdf
+
+# Dependencies and build artifacts
+*.so
+*.o
+*.a
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -20,6 +25,11 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
 # Python
 __pycache__/
 *.pyc
@@ -27,37 +37,11 @@ __pycache__/
 *.pyd
 .Python
 *.so
+*.egg-info/
+.eggs/
 
-# Build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# R specific
+.Rhistory
+.RData
+.Rproj.user/
 ```
